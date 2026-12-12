@@ -1,4 +1,4 @@
-# SIMULATION-OF-THIN-FILM-DEPOSITION-ON-A-SILICON-SUBSTRATE-USING-SEMULATOR-3D
+ # SIMULATION-OF-THIN-FILM-DEPOSITION-ON-A-SILICON-SUBSTRATE-USING-SEMULATOR-3D
 EXPERIMENT NO. 3 SIMULATION OF THIN-FILM DEPOSITION ON A SILICON SUBSTRATE USING SEMULATOR 3D
 
 ## Aim
@@ -23,7 +23,7 @@ SEMulator 3D is a virtual fabrication platform that represents a process flow as
 ## Suggested simulation task
 Model a silicon wafer with a single deposited film. Use the same material and deposition model for all runs, and vary only the nominal film thickness. The instructor should select a material available in the local material library (for example, an oxide or nitride film) and confirm the supported units and deposition options.
 
-<img width="833" height="166" alt="image" src="https://github.com/user-attachments/assets/e2454e56-e326-4171-b47a-bd34b5bd32e3" />
+<img width="946" height="287" alt="image" src="https://github.com/user-attachments/assets/c9445078-c986-41c5-8ba6-a8957e7698f3" />
 
 ## Simulation workflow
 1.	Launch SEMulator 3D and open the instructor-provided project/template, or create a new process model using the available project workflow.
@@ -43,22 +43,3 @@ Model a silicon wafer with a single deposited film. Use the same material and de
 8.	Record the measured or specified film thickness using the viewer's measurement/virtual-metrology tools, if available.
 
 9.	Repeat the process for Runs B and C by changing only the nominal deposition thickness. Save each run separately.
-
-10.	Compare the three 3D structures and complete the observation table. Capture screenshots showing the process step and final cross-sections.
-
-## Observation table
-<img width="840" height="215" alt="image" src="https://github.com/user-attachments/assets/e54d9665-0f96-4c4f-95ab-9859069c8bd0" />
-			
-## Analysis
-Compare the input and measured thickness values. If the software measurement is not available, report the nominal process setting and mark measured thickness as 'Not available'. Explain how increasing deposited thickness changes the final geometry. Do not claim that the simulated film is experimentally deposited or that the simulation predicts material properties unless those analyses were explicitly performed.
-
-## Output to be attached
-•	Screenshot of wafer setup and deposition-step parameters.
-•	3D viewer screenshot for each run.
-•	Cross-sectional screenshot showing the silicon substrate and deposited film.
-•	A short comparison of the three thickness settings.
-
-## Result
-A virtual thin-film deposition process was created and executed in SEMulator 3D. The resulting 3D structures were inspected and the effect of changing the nominal deposition thickness was documented.
-
- 
